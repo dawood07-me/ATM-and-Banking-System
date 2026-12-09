@@ -1,7 +1,7 @@
 # ATM-AND-BANKING-SYSTEM
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040055    
+# Name: DAWOOD M
+# Date: 04/10/2026
 
 
 # AIM:
@@ -48,6 +48,8 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="1082" height="893" alt="image" src="https://github.com/user-attachments/assets/ba65425f-9bb0-4cd6-926d-4db52baa527a" />
+
 
 
 
@@ -68,6 +70,9 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1050" height="607" alt="image" src="https://github.com/user-attachments/assets/73fc084c-0b1a-4d14-a0cb-7b6aa9db29bc" />
+
+
 
 
 # COMMUNICTION DIAGRAM:
@@ -75,6 +80,8 @@ Create detailed charts that…
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
+
+<img width="991" height="807" alt="image" src="https://github.com/user-attachments/assets/d5961feb-abed-4139-bf85-91c4da1be40c" />
 
 
 
@@ -89,6 +96,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="998" height="692" alt="image" src="https://github.com/user-attachments/assets/7c9c3b09-198b-4bd2-81a1-fceb78ccff15" />
 
 
 
@@ -107,6 +115,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="842" height="782" alt="image" src="https://github.com/user-attachments/assets/c9c0742c-2a23-47df-83a7-b81073c2567f" />
 
 
 
@@ -128,6 +137,10 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="902" height="837" alt="image" src="https://github.com/user-attachments/assets/a452811c-ff47-411f-b357-d10fc72da799" />
+
+
+
 
 
 
@@ -135,4 +148,3 @@ Plan and understand the detailed functionality of an existing or future scenario
 # RESULT
 
 Thus the project to develop ATM and Banking system was developed using Star UML Software is done successfully.
-
